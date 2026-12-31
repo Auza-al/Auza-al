@@ -1,4 +1,4 @@
-<img src="header.svg" alt="Auza-al. I build websites and tools for AI coding agents." width="100%"/>
+<img src="header.svg" alt="Auza Priatmojo. I build websites and tools for AI coding agents." width="100%"/>
 
 I started with small websites for everyday businesses: a laundry, a coffee shop, a restaurant, a car showroom. Now I also build **Klenvo**, a plugin that checks what AI coding agents write.
 
