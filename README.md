@@ -18,3 +18,5 @@ My work spans web and mobile applications, databases, QA automation, and Linux-b
 | **Mobile** | <img src="assets/tech/flutter.svg" alt="Flutter" height="36"/> <img src="assets/tech/kotlin.svg" alt="Kotlin" height="36"/> <img src="assets/tech/openjdk.svg" alt="Java" height="36"/> <img src="assets/tech/android.svg" alt="Android" height="36"/> |
 | **QA** | <img src="assets/tech/selenium.svg" alt="Selenium" height="36"/> <img src="assets/tech/katalon.svg" alt="Katalon Studio" height="36"/> |
 | **Tools &amp; Deployment** | <img src="assets/tech/git.svg" alt="Git" height="36"/> <img src="assets/tech/github.svg" alt="GitHub" height="36"/> <img src="assets/tech/postman.svg" alt="Postman" height="36"/> <img src="assets/tech/nginx.svg" alt="NGINX" height="36"/> <img src="assets/tech/pm2.svg" alt="PM2" height="36"/> <img src="assets/tech/linux.svg" alt="Linux" height="36"/> |
+
+<img src="assets/coding.svg" alt="Auza codes at night, gets stuck, sleeps, wakes up and fixes the bug" width="100%"/>
