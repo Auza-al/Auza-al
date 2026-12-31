@@ -4,6 +4,10 @@ I'm a **System Engineer** based in Jakarta, Indonesia. I work across the full li
 
 My work spans web and mobile applications, databases, QA automation, and Linux-based deployment. I focus on systems that are reliable, easy to maintain, and ready to grow.
 
+## How I work
+
+<img src="assets/workflow.svg" alt="How I work: design, build, test, deploy, monitor, then back to design with what was learned" width="100%"/>
+
 ## 💡 Technologies and Expertise
 
 | Category | Technologies |
