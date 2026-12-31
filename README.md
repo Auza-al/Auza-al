@@ -1,8 +1,8 @@
-<img src="header.svg" alt="Auza Priatmojo. I build websites and tools for AI coding agents." width="100%"/>
+<img src="header.svg" alt="Auza Priatmojo, System Engineer" width="100%"/>
 
-I started with small websites for everyday businesses: a laundry, a coffee shop, a restaurant, a car showroom. Now I also build **Klenvo**, a plugin that checks what AI coding agents write.
+I'm a **System Engineer** based in Jakarta, Indonesia. I work across the full life cycle of a system, from designing how its parts fit together to building, testing, and deploying it.
 
-I work mainly with **JavaScript**, **HTML**, and **CSS**.
+My work spans web and mobile applications, databases, QA automation, and Linux-based deployment. I focus on systems that are reliable, easy to maintain, and ready to grow.
 
 ## Projects
 
