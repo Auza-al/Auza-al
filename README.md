@@ -4,53 +4,6 @@ I'm a **System Engineer** based in Jakarta, Indonesia. I work across the full li
 
 My work spans web and mobile applications, databases, QA automation, and Linux-based deployment. I focus on systems that are reliable, easy to maintain, and ready to grow.
 
-## Projects
-
-<a href="https://github.com/Auza-al/klenvo"><img src="assets/klenvo.svg" alt="Klenvo" width="100%"/></a>
-
-**[Klenvo](https://github.com/Auza-al/klenvo)** checks each file an AI coding agent edits and tells the agent what to fix, from template-looking design to hardcoded credentials and database queries inside loops. It runs locally, has no dependencies, and works with Claude Code, Codex, Cursor, Gemini CLI, and others.
-
-**Node.js** · [Code](https://github.com/Auza-al/klenvo) · [Install](https://github.com/Auza-al/klenvo#installation)
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Auza-al/web-laundry"><img src="assets/laundry.svg" alt="Laundry website" width="100%"/></a>
-      <p><b>Laundry</b><br/>A laundry site that takes orders through WhatsApp, with an admin page demo for orders and promo banners.</p>
-      <p><a href="https://github.com/Auza-al/web-laundry">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Auza-al/web-restaurant"><img src="assets/restaurant.svg" alt="Restaurant website" width="100%"/></a>
-      <p><b>Restaurant</b><br/>Guests pick dishes and a table number, and the order is sent to a Google Sheet through Apps Script.</p>
-      <p><a href="https://github.com/Auza-al/web-restaurant">Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Auza-al/attendance-website"><img src="assets/attendance.svg" alt="Attendance website" width="100%"/></a>
-      <p><b>Attendance</b><br/>Records who is present in each group, filters the list, and exports it to Excel or a printed report.</p>
-      <p><a href="https://github.com/Auza-al/attendance-website">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Auza-al/car-sorum-website"><img src="assets/car.svg" alt="Car showroom website" width="100%"/></a>
-      <p><b>Car showroom</b><br/>A car catalog filtered by SUV, sport, or sedan, with inquiries that open in WhatsApp.</p>
-      <p><a href="https://github.com/Auza-al/car-sorum-website">Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Auza-al/web-coffee-shop"><img src="assets/coffee.svg" alt="Coffee shop website" width="100%"/></a>
-      <p><b>Coffee shop</b><br/>A storefront for coffee and pastries with a cart that keeps a running total.</p>
-      <p><a href="https://github.com/Auza-al/web-coffee-shop">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Auza-al/school-website"><img src="assets/school.svg" alt="School website" width="100%"/></a>
-      <p><b>School</b><br/>A multi-page high school site covering academics, news, facilities, staff, and admissions.</p>
-      <p><a href="https://github.com/Auza-al/school-website">Code</a></p>
-    </td>
-  </tr>
-</table>
-
 ## 💡 Technologies and Expertise
 
 | Category | Technologies |
